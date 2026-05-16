@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMG Login Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <button class="back-btn"><i class="fa-solid fa-chevron-left"></i></button>
+
+        <div class="header-wave">
+            <div class="logo-area">
+                <div class="logo-globe">
+                    <i class="fa-solid fa-earth-americas"></i>
+                </div>
+                <h1>UMG</h1>
+            </div>
+            <svg class="wave-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="#222222" fill-opacity="1" d="M0,224L120,208C240,192,480,160,720,186.7C960,213,1200,299,1320,341.3L1440,384L1440,320L1320,320C1200,320,960,320,720,320C480,320,240,320,120,320L0,320Z"></path>
+            </svg>
+        </div>
+
+        <form class="login-form">
+            
+            <div class="input-group">
+                <i class="fa-solid fa-user icon-left"></i>
+                <div class="country-code">
+                    <span>+251</span>
+                    <i class="fa-solid fa-caret-down"></i>
+                </div>
+                <div class="divider"></div>
+                <input type="tel" id="phone" placeholder="90***" required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-lock icon-left"></i>
+                <input type="password" id="password" placeholder="••••••" required>
+                <i class="fa-regular fa-eye-slash icon-right" id="togglePassword"></i>
+            </div>
+
+            <div class="remember-me">
+                <label class="checkbox-container">
+                    <input type="checkbox" id="rememberMe" checked>
+                    <span class="checkmark"></span>
+                    Remember Username/Password
+                </label>
+            </div>
+
+            <button type="submit" id="loginBtn" class="login-btn">Login Now</button>
+
+            <div class="register-link">
+                No Account? <a href="#">Register</a>
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
